@@ -1,4 +1,4 @@
-console.log("Crumb & Cream website loaded successfully.");
+console.log("CrumbleVelvet website loaded successfully.");
 
 document.addEventListener("DOMContentLoaded", function () {
 
