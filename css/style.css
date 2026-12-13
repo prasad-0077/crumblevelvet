@@ -820,41 +820,49 @@ footer p {
 }
 
 
-/* ---------- MOBILE ---------- */
+/* ========================================
+   MOBILE RESPONSIVE IMPROVEMENTS
+   ======================================== */
 
 @media (max-width: 600px) {
 
-    .trust-section {
-        padding: 25px 12px;
+    /* NAVBAR */
+
+    .navbar {
+        min-height: 65px;
+        padding: 12px 10px;
+        justify-content: space-between;
+        gap: 5px;
     }
 
-    .trust-container {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 9px;
+    .logo {
+        position: static;
+        transform: none;
+        font-size: 19px;
+        letter-spacing: 0;
+        white-space: nowrap;
     }
 
-    .trust-item {
-        gap: 8px;
-        padding: 12px 9px;
-        border-radius: 12px;
+    .nav-actions {
+        margin-left: auto;
+        gap: 2px;
     }
 
-    .trust-icon {
+    .nav-icon {
         width: 32px;
         height: 32px;
     }
 
-    .trust-icon svg {
-        width: 17px;
-        height: 17px;
+    .nav-icon svg {
+        width: 18px;
+        height: 18px;
     }
 
-    .trust-text h3 {
-        font-size: 12px;
-    }
+    /* SEARCH BOX */
 
-    .trust-text p {
-        font-size: 9px;
+    .search-box {
+        width: min(280px, calc(100vw - 20px));
+        right: 0;
     }
 
 }
@@ -1159,6 +1167,9 @@ footer p {
     color: #8a7569;
 }
 
+.product-card.search-hidden {
+    display: none;
+}
 .product-card.search-hidden {
     display: none;
 }
